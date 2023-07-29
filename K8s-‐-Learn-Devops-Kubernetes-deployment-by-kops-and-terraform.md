@@ -55,5 +55,9 @@ install_kops
 
 ![image](https://github.com/sanbabba/udemy/assets/6567692/22b4af13-b166-4c07-ad33-04448ec123b1)
 
+![image](https://github.com/sanbabba/udemy/assets/6567692/679f5438-5856-46c7-9470-6dfb14c2ef75)
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/e508c351-5e6b-408b-b07c-272a996b6637)
+
 
 
