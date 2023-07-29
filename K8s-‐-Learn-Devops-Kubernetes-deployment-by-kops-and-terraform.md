@@ -60,6 +60,16 @@ install_kops
 ![image](https://github.com/sanbabba/udemy/assets/6567692/e508c351-5e6b-408b-b07c-272a996b6637)
 
 ![image](https://github.com/sanbabba/udemy/assets/6567692/cf7d51b0-dd51-4c32-836e-3b76570e63b1)
-![image](https://github.com/sanbabba/udemy/assets/6567692/6eb0a5ff-65b2-4328-880b-e85bf7a05b28)
 
+cd /tmp/terraform_code
+terraform init 
+# Archlinux installed terraform in v12 
+# and still kops is producing code in terraform v11
+terraform plan
+...errors ...
+ 
+# terraform v11 code can be converted to terrafrom v12 
+terraform 0.12upgrade
+terraform plan
+terraform apply  
 
