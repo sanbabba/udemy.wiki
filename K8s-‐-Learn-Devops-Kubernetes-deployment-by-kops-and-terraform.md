@@ -9,4 +9,47 @@ https://docs.aws.amazon.com/cli/latest/userguide/awscli-install-windows.html
 ![image](https://github.com/sanbabba/udemy/assets/6567692/0cc21279-6358-4c69-9c50-ccaec6b43a60)
 
 ![image](https://github.com/sanbabba/udemy/assets/6567692/20fc3c63-1e66-4d91-8524-c572eb882681)
+KUBECTL_BIN=kubectl
+ 
+function install_kubectl {
+    if [ -z $(which $KUBECTL_BIN) ]
+       then
+           curl -LO https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/linux/amd64/$KUBECTL_BIN
+           chmod +x ${KUBECTL_BIN}
+           sudo mv ${KUBECTL_BIN} /usr/local/bin/${KUBECTL_BIN}
+    else
+       echo "Kubectl is most likely installed"
+    fi
+ 
+}
+
+
+install kubectl
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/817f911c-9927-4565-aa2a-858e434ff1d7)
+![image](https://github.com/sanbabba/udemy/assets/6567692/738d5541-9087-4b3c-9084-44df6478dcf4)
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/2f80b72e-a3df-4f9b-a57c-5dd897f488bc)
+function install_kops {
+    if [ -z $(which kops) ]
+       then
+           curl -LO https://github.com/kubernetes/kops/releases/download/$(curl -s https://api.github.com/repos/kubernetes/kops/releases/latest | grep tag_name | cut -d '"' -f 4)/kops-linux-amd64
+           chmod +x kops-linux-amd64
+           mv kops-linux-amd64 /usr/local/bin/kops
+       else
+           echo "kops is most likely installed"
+       fi
+}
+ 
+install_kops
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/d3ac115b-fc3a-4115-9c90-fad824c42d60)
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/de08656e-8e68-46f9-b8b6-9fb48c481c9e)
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/baac8c2a-5c57-4960-b587-fb82c37ddde6)
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/1957bb31-d41d-4e90-b52f-9eb536c59eab)
+
+
 
