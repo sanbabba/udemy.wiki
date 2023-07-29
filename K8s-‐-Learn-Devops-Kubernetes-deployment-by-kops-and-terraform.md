@@ -72,3 +72,5 @@ terraform plan
 terraform 0.12upgrade
 terraform plan
 terraform apply  
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/359a5cd7-f357-4224-91e8-04afb2bb9885)
