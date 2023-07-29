@@ -72,4 +72,3 @@ terraform plan
 terraform 0.12upgrade
 terraform plan
 terraform apply  
-
