@@ -6,4 +6,7 @@ Please check this web page:
 
 https://docs.aws.amazon.com/cli/latest/userguide/awscli-install-windows.html
 
+![image](https://github.com/sanbabba/udemy/assets/6567692/0cc21279-6358-4c69-9c50-ccaec6b43a60)
+
+![image](https://github.com/sanbabba/udemy/assets/6567692/20fc3c63-1e66-4d91-8524-c572eb882681)
 
